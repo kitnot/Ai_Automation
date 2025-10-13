@@ -46,6 +46,9 @@ text
 npm init -y
 npm install express twilio dotenv flask
 pip install python-dotenv
+pip install flask
+pip install twilio
+pip install express
 Wait for installation to complete
 
 5. Start Your Local Server
